@@ -5,7 +5,7 @@ End-to-end customer shopping behaviour analysis using **Python (EDA & cleaning)*
 **Presentation:** https://customer-shopping-behavi-qhi8rby.gamma.site/
 
 
-![alt text](<img width="1122" height="688" alt="Screenshot 2026-11-20 201405" src="https://github.com/user-attachments/assets/3b11fdb4-8c1f-4af5-a850-fb0d64569866" />
+(<img width="1122" height="688" alt="Screenshot 2026-11-20 201405" src="https://github.com/user-attachments/assets/3b11fdb4-8c1f-4af5-a850-fb0d64569866" />
 )
 
 ## Dataset
