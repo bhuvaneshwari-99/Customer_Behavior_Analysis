@@ -18,7 +18,8 @@
 | 3 | Clothing is the top category by revenue | About $104K |
 | 4 | Male customers bring in more total revenue | About $157.9K vs $75.2K for female customers. [Add: average spend per customer by gender, to show whether this is volume or spend] |
  
-![Dashboard](images/dashboard_overview.png)
+<img width="1122" height="688" alt="Screenshot 2026-11-20 201405" src="https://github.com/user-attachments/assets/ba8579f9-4536-44e0-8020-fffc76f9f651" />
+
  
 ---
  
