@@ -79,4 +79,7 @@ Then run `sql/SQL_Queries.sql` against the `customer` table and open the `.pbix`
 ## Author
  
 **Bhuvaneshwari L** · [LinkedIn](https://www.linkedin.com/in/bhuvaneshwaril/) · [GitHub](https://github.com/bhuvaneshwari-99) · lbhuvaneshwari729@gmail.com
+
+---
+<p align="center"><i>If you found this project useful, please give it a ⭐</i></p>
  
